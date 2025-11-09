@@ -1,0 +1,59 @@
+/* General */
+body {
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1600891963933-c6fbc1b9b4b0?w=1600&auto=format&fit=crop&q=80")
+      no-repeat center center/cover;
+  height: 100vh;
+}
+
+.hero-section .btn {
+  transition: 0.3s ease;
+}
+
+.hero-section .btn:hover {
+  transform: scale(1.1);
+}
+
+/* Menu Section */
+.menu-section {
+  background-color: #fff;
+}
+
+.menu-card img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-card {
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Testimonials */
+.testimonials-section .card {
+  border: none;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.testimonials-section .card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+.footer-section i:hover {
+  color: #facc15;
+  cursor: pointer;
+}
